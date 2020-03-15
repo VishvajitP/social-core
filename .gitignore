@@ -51,3 +51,5 @@ changelog.sh
 .python-version
 
 .pytest_cache/
+config.bat
+node_modules
